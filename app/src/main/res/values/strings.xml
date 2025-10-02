@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Projet_M2</string>
+    <string name="Application_name">Recipe inspiration</string>
+    <string name="Pres_txt">Presentation texte</string>
+    <string name="Q1_txt">q1</string>
+    <string name="Q2_txt">a</string>
+    <string name="Q3_txt">e</string>
+    <string name="Q5_txt">b</string>
+    <string name="Q4_txt">m</string>
+    <string name="Q6_txt">d</string>
+    <string name="Q7_txt">n</string>
+    <string name="Q8_txt">e</string>
+    <string name="Q9_txt">j</string>
+    <string name="Q10_txt">n</string>
+</resources>
